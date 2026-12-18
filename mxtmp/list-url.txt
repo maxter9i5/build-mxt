@@ -1,0 +1,6 @@
+# URL de la lista maestra de servidores de mxtMP.
+# Por defecto usa el servidor maestro local en http://127.0.0.1:3000
+# Cuando publiques build-mxt\mxtmp\list-server en Vercel o un VPS, cambia esta linea por tu URL HTTPS,
+# por ejemplo:
+# https://mxtmp-servers.vercel.app
+http://127.0.0.1:3000
