@@ -1,0 +1,2 @@
+# URL de la lista maestra de servidores de mxtMP.
+https://mxtmp-list.vercel.app

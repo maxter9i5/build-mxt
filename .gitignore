@@ -1,0 +1,6 @@
+data/
+data-mxtmp/
+*.log
+*.lock
+launcher-config.json
+launcher-window.json
