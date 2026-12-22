@@ -16,6 +16,7 @@ Descarga el paquete comprimido desde la sección de [Releases](https://github.co
 - **Frame Pacing**, **Texture Sharpness**, **16x Anisotropic Filtering**, **Full-detail Reflections**, **Colour Filter**, **Remove Letterboxing**, **Aspect Ratio + 24 resoluciones** y **`panel_key`**.
 - **Ajustes → Lanzador → Carpetas**: si la carpeta del juego no es válida, el launcher abre esa sección con un aviso y el foco en el campo.
 - **Cierre automático** del launcher al salir del juego.
+- **Estado de conexión real en la pantalla de carga**: `mxtmp.dll` escribe el avance de la unión en `join-status.json` y el launcher lo muestra (lista, huella, conexión, descarga de recursos, conectado). Si el servidor está apagado, usa otra versión de mxtMP o falla la lista, la pantalla de carga muestra el error al momento con **REINTENTAR**, **ELEGIR OTRO SERVIDOR** y **VER CONSOLA** en vez de quedarse en «Sincronizando…».
 - **Overlay F9/F10 con identidad MXT**: logo MXT y versión MXT 0.4.0; panel F9 de rendimiento por defecto a la derecha, un poco debajo del HUD de armas.
 - **Pantalla de carga MXT sin fondo**: la tarjeta de carga (estrellas + logo MXT) flota sobre una ventana transparente, sin fondo negro detrás.
 - **Ventana del juego con identidad MXT**: el título de la ventana dice `MXT` (FPS/ms), y la ventana, Alt+Tab y la barra de tareas muestran el icono de MXT (también el icono del ejecutable `mxt.exe`).
